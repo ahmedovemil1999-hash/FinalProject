@@ -1,0 +1,160 @@
+{
+  "movies": [
+    {
+      "id": "1",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "imdbRating": 8.5,
+      "genre": "Sci-Fi",
+      "category": "trending",
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2QyZGU4ZDctOWMzMy00NTYzLTk0N2MtMjA4N2EzODk1YzIyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Rebecca Ferguson"
+      ],
+      "description": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family.",
+      "trailerUrl": "https://www.youtube.com/watch?v=Way9Dexny3w",
+      "durationMinutes": 166
+    },
+    {
+      "id": "2",
+      "title": "Inception",
+      "year": 2010,
+      "imdbRating": 8.8,
+      "genre": "Sci-Fi",
+      "category": "top_rated",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_FMjpg_UX1000_.jpg",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "description": "A thief who steals corporate secrets through dream-sharing technology is given the inverse task of planting an idea.",
+      "trailerUrl": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+      "durationMinutes": 148
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "imdbRating": 9,
+      "genre": "Action",
+      "category": "top_rated",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_FMjpg_UX1000_.jpg",
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "description": "Batman raises the stakes in his war on crime against the Joker, a criminal mastermind who plunges Gotham into anarchy.",
+      "trailerUrl": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "durationMinutes": 152
+    },
+    {
+      "id": "4",
+      "title": "Interstellar",
+      "year": 2014,
+      "imdbRating": 8.7,
+      "genre": "Sci-Fi",
+      "category": "popular",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "trailerUrl": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "durationMinutes": 169
+    },
+    {
+      "id": "5",
+      "title": "Parasite",
+      "year": 2019,
+      "imdbRating": 8.5,
+      "genre": "Thriller",
+      "category": "popular",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYWZjMjkwZjItMjA1My00N2ZlLTg3NDctOGQ1Y2E2ODZlY2I1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "cast": [
+        "Song Kang-ho",
+        "Lee Sun-kyun",
+        "Cho Yeo-jeong"
+      ],
+      "description": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "trailerUrl": "https://www.youtube.com/watch?v=5xH0HfJHsaY",
+      "durationMinutes": 132
+    },
+    {
+      "id": "6",
+      "title": "Whiplash",
+      "year": 2014,
+      "imdbRating": 8.5,
+      "genre": "Drama",
+      "category": "trending",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTA5NDZlZGUtMjAxOS00YTRkLTkwYmMtWTQ0NWE4NjJiNGEzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+      "cast": [
+        "Miles Teller",
+        "J.K. Simmons",
+        "Melissa Benoist"
+      ],
+      "description": "A promising young drummer enrolls at a cut-throat music conservatory where his dreams of greatness are mentored by an instructor who will stop at nothing.",
+      "trailerUrl": "https://www.youtube.com/watch?v=7d_jQycdQGo",
+      "durationMinutes": 106
+    }
+  ],
+  "genres": [
+    {
+      "id": "1",
+      "name": "Action"
+    },
+    {
+      "id": "2",
+      "name": "Sci-Fi"
+    },
+    {
+      "id": "3",
+      "name": "Drama"
+    },
+    {
+      "id": "4",
+      "name": "Thriller"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "movieId": "1",
+      "userName": "Emil",
+      "rating": 5,
+      "comment": "Vizual və səs dizaynı möhtəşəmdir.",
+      "createdAt": "2026-11-20T18:00:00.000Z"
+    },
+    {
+      "movieId": "tt3566834",
+      "userName": "emil daşdəmir",
+      "rating": 5,
+      "comment": "yaxşı film deyil",
+      "createdAt": "2026-11-25T17:30:41.619Z",
+      "id": "Q80AHA2GvFE"
+    },
+    {
+      "movieId": "tt16311594",
+      "userName": "emil daşdəmir",
+      "rating": 5,
+      "comment": "yaxşı filmdi",
+      "createdAt": "2026-11-25T17:31:51.897Z",
+      "id": "ZcTD8wu3crQ"
+    },
+    {
+      "movieId": "tt4116284",
+      "userName": "Elmira Ahmedova",
+      "rating": 5,
+      "comment": "pis filmdi",
+      "createdAt": "2026-11-25T17:35:31.921Z",
+      "id": "8-aJ4GVgJKQ"
+    }
+  ],
+  "watchlist": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
